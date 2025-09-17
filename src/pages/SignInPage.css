@@ -1,0 +1,121 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f2f5;
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  min-height: 100vh; 
+}
+
+.signin-container {
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  min-height: 100vh; 
+  box-sizing: border-box;
+  width: 100%; 
+}
+
+.signin-content-wrapper {
+  width: 100%;
+  min-width: 400px;
+  background-color: #FFFFFF; 
+  padding: 30px; 
+  border-radius: 16px; 
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); 
+  box-sizing: border-box;
+  text-align: left; 
+   min-height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+}
+
+.signin-heading {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1D2226;
+  margin-top: 0;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+.signin-description {
+  font-size: 16px;
+  color: #6C757D;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+.signin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Space between form groups */
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.form-group label {
+  font-size: 13px; /* Smaller label text */
+  color: #6C25FF; /* Purple label color */
+  position: absolute; /* Position relative to form-group */
+  top: -8px; /* Move label above the input */
+  left: 10px;
+  background-color: white; /* To make the label "float" */
+  padding: 0 5px;
+  z-index: 1; /* Ensure label is above input */
+  pointer-events: none; /* Label shouldn't interfere with input click */
+}
+
+.form-input {
+  width: calc(100% - 20px); /* Adjust for padding */
+  padding: 12px 10px;
+  border: 1px solid #E0E0E0; /* Light grey border */
+  border-radius: 8px;
+  font-size: 16px;
+  color: #1D2226;
+  outline: none; /* Remove default outline */
+  transition: border-color 0.2s;
+  background-color: transparent; /* Ensure background is clear for label */
+}
+
+.form-input::placeholder {
+  color: #a0a0a0; /* Placeholder text color */
+}
+
+.form-input:focus {
+  border-color: #6C25FF; /* Purple border on focus */
+}
+
+.login-btn {
+  /* --- Add these properties --- */
+  display: block; /* Ensures the link takes up the full width */
+  text-align: center; /* Centers the "Login" text */
+  text-decoration: none; /* Removes the default link underline */
+
+  /* --- Existing styles --- */
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #C0C0C0;
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 10px;
+  box-sizing: border-box; /* Important for consistent sizing */
+}
+
+.login-btn:hover {
+  background-color: #a0a0a0;
+}

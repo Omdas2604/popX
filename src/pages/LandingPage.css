@@ -1,0 +1,78 @@
+/* Import a font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #FFFFFF;
+}
+
+.landing-container {
+  display: flex;
+  justify-content: center; /* Horizontally centers the content */
+  align-items: center; /* Vertically centers the content */
+  min-height: 100vh; /* Makes the container fill the screen's height */
+  box-sizing: border-box;
+  padding: 20px;
+}
+
+/* This section creates the grey content card */
+.content-wrapper {
+  width: 100%;
+  max-width: 380px;
+  background-color: #F7F8F9;
+  text-align: center;
+  padding: 40px 30px; /* Increased padding for more vertical space */
+  border-radius: 16px;
+  box-sizing: border-box;
+  min-height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+}
+
+.content-wrapper h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1D2226;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.content-wrapper p {
+  font-size: 16px;
+  color: #6C757D;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+.button-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Base styles for both the button and the link */
+.btn {
+  display: inline-block; /* Helps style the Link component properly */
+  text-decoration: none; /* Removes underline from the Link */
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  box-sizing: border-box; /* Ensures padding is included in the width */
+}
+
+.btn-primary {
+  background-color: #6C25FF;
+  color: white;
+}
+
+.btn-secondary {
+  background-color: #CEBAFB;
+  color: #1D2226;
+}

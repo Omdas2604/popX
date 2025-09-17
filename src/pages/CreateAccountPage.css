@@ -1,0 +1,186 @@
+/* Import a font from Google Fonts (Poppins is already used) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f2f5; /* Light grey background for the whole page */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.create-account-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.create-account-wrapper {
+  width: 100%;
+  min-width: 400px; /* Adjust max-width as needed */
+  background-color: #FFFFFF; /* White background for the form area */
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Subtle shadow */
+  box-sizing: border-box;
+  text-align: left;
+   min-height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+}
+
+.create-account-heading {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1D2226;
+  margin-top: 0;
+  margin-bottom: 25px; /* More space below heading */
+  line-height: 1.2;
+}
+
+.create-account-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px; /* Space between form groups */
+}
+
+/* Floating Label Styles */
+.form-group-floating {
+  position: relative;
+  margin-bottom: 5px; /* Space between inputs */
+}
+
+.form-input-floating {
+  width: calc(100% - 20px); /* Adjust for padding */
+  padding: 18px 10px 6px 10px; /* More top padding for floating label */
+  border: 1px solid #E0E0E0;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #1D2226;
+  outline: none;
+  background-color: #FFFFFF; /* Ensure white background for input */
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.form-group-floating label {
+  position: absolute;
+  top: 8px; /* Position label to look like a placeholder */
+  left: 10px;
+  font-size: 13px;
+  color: #888; /* Grey color for initial state */
+  pointer-events: none; /* Make label unclickable */
+  transition: all 0.2s ease; /* Smooth transition for label */
+  background-color: transparent; /* Needed if input has a color */
+  padding: 0 4px; /* Small padding to lift off border */
+  transform-origin: left top;
+}
+
+/* Floating label effect when input is focused or has content */
+.form-input-floating:focus + label,
+.form-input-floating:not(:placeholder-shown) + label {
+  top: -8px; /* Move label above the input */
+  left: 10px;
+  font-size: 12px; /* Smaller text when floated */
+  color: #6C25FF; /* Purple color when active */
+  background-color: #FFFFFF; /* White background for the "chip" effect */
+  padding: 0 5px;
+  z-index: 1; /* Ensure label is above input */
+}
+
+.form-input-floating:focus {
+  border-color: #6C25FF; /* Purple border on focus */
+}
+
+/* Radio Button Group Styling */
+.form-group-radio {
+  margin-top: 15px; /* Space above radio buttons */
+}
+
+.radio-question {
+  display: block;
+  font-size: 14px;
+  color: #1D2226;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.radio-options {
+  display: flex;
+  gap: 20px; /* Space between Yes and No */
+}
+
+.radio-options input[type="radio"] {
+  /* Hide default radio button */
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.radio-options input[type="radio"] + label {
+  position: relative;
+  padding-left: 25px; /* Space for custom radio button */
+  cursor: pointer;
+  font-size: 15px;
+  color: #1D2226;
+  line-height: 20px; /* Align text with custom radio */
+}
+
+.radio-options input[type="radio"] + label::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #E0E0E0; /* Default border color */
+  border-radius: 50%;
+  background: #fff;
+  transition: all 0.2s ease;
+}
+
+.radio-options input[type="radio"]:checked + label::before {
+  border-color: #6C25FF; /* Purple border when checked */
+  background-color: #6C25FF; /* Purple background when checked */
+}
+
+.radio-options input[type="radio"]:checked + label::after {
+  content: '';
+  position: absolute;
+  left: 6px; /* Position of the inner dot */
+  top: 6px; /* Position of the inner dot */
+  width: 8px;
+  height: 8px;
+  background: #fff; /* White dot */
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+
+/* Create Account Button */
+.create-account-btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #6C25FF; /* Purple color for the button */
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 30px; /* Space above the button */
+}
+
+.create-account-btn:hover {
+  background-color: #5a1edc; /* Slightly darker purple on hover */
+}
+.form-input-floating::placeholder {
+  color: transparent;
+}
